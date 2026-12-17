@@ -119,7 +119,7 @@ let db;try{db=JSON.parse(localStorage.getItem(KEY)||'null')||JSON.parse(JSON.str
 for(const k in blank)if(!Array.isArray(db[k]))db[k]=[];
 const $=s=>document.querySelector(s), money=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}), today=()=>new Date().toISOString().slice(0,10), id=()=>crypto.randomUUID();
 const SUPABASE_URL='https://uiwbvdpqsyjxecsljaau.supabase.co';
-const SUPABASE_ANON_KEY='sb_publishable_6W6DdKhhlNW4iFud-kW01A_WJQzVIRA';
+const sb_publishable_6W6DdKhhlNW4iFud-kW01A_WJQzVIRA='sb_publishable_6W6DdKhhlNW4iFud-kW01A_WJQzVIRA';
 const ADMIN_EMAIL='surajdevakule27@gmail.com';
 const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 let currentUser=null,isAdmin=true,cloudReady=false,savingCloud=false,saveAgain=false;
